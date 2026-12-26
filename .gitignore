@@ -1,0 +1,12 @@
+# Contiene il token Telegram
+avvia.sh
+
+# Stato locale del tracker
+*.blocco
+*.tmp
+
+# Java / IDE
+*.class
+.idea/
+.vscode/
+*.iml

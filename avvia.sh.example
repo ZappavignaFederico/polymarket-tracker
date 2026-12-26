@@ -1,0 +1,9 @@
+#!/bin/bash
+# Copia questo file in avvia.sh e inserisci i tuoi dati. avvia.sh non va su git.
+export TELEGRAM_TOKEN="IL_TUO_TOKEN"
+export TELEGRAM_CHAT_ID="IL_TUO_CHAT_ID"
+
+WALLET="0x..."
+SOGLIA=1000
+
+java Tracker.java "$WALLET" "$SOGLIA"
